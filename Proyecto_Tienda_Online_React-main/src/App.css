@@ -1,0 +1,72 @@
+/* Hero Section */
+.hero {
+  background: url("https://images.pexels.com/photos/102127/pexels-photo-102127.jpeg") center/cover no-repeat;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+/* Contenedor del contenido */
+.hero-content {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 40px 50px;
+  border-radius: 15px;
+
+  /* Fondo translúcido para resaltar sobre la imagen */
+  background: rgba(0, 0, 0, 0.35);
+
+  /* Sombra suave alrededor */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+
+  /* Animación */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-content:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Título principal */
+.hero-title {
+  font-size: 50px;
+  font-weight: 900;
+  margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+  text-transform: uppercase;
+
+  /* Sombra de texto para contraste */
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6), 
+               -1px -1px 3px rgba(255,255,255,0.2);
+}
+
+/* Subtítulo */
+.hero-subtitle {
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 30px;
+  line-height: 1.5;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+/* Botón de acción */
+.btn-cta {
+  padding: 14px 32px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  background: #ffffff;
+  color: #ff6f61;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.btn-cta:hover {
+  background: #ff6f61;
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
